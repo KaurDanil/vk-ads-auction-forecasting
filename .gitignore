@@ -1,0 +1,14 @@
+.venv/
+data/
+__pycache__/
+*.pyc
+*.zip
+.ipynb_checkpoints/
+
+outputs/*
+!outputs/result.tsv
+
+calibrate.py
+calibrate_v2.py
+calibrate_v2_fast.py
+check_rounding.py
